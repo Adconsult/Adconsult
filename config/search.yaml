@@ -1,0 +1,26 @@
+# Search configuration — edit without touching code
+
+searches:
+  - region: "Москва"
+    city_id: "1"           # 2GIS city id
+    categories:
+      - "Интернет-магазины"
+      - "Маркетплейсы"
+      - "Торговля"
+    max_per_run: 50
+
+  - region: "Санкт-Петербург"
+    city_id: "2"
+    categories:
+      - "Интернет-магазины"
+      - "Торговля"
+    max_per_run: 50
+
+# Only send to verified emails
+require_verified_email: true
+
+# Days to wait before re-contacting the same company
+re_contact_days: 90
+
+# Max emails to send per day (GMass limit awareness)
+max_emails_per_day: 200
